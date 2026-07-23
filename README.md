@@ -13,3 +13,4 @@
 <br>
 刷机工具和驱动：<a href="https://docs.radxa.com/rock4/rock4d/low-level-dev/tool_rkdevtool" target="_blank">docs.radxa.com</a>
 <br>
+MiniLoaderAll.bin：<a href="https://github.com/TianLang-Hacker/OEC-OEC-Turbo-Flash-tool-and-Armbian-Linux-mirror/releases/latest" target="_blank">Github Release</a>（实在是找不到来源了，干脆直接放到Release里了）
