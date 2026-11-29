@@ -2,7 +2,7 @@
 
 本仓库只存储 OEC 或 OEC Turbo 刷机所需要的资源，如果需要教程可以看看这篇文章：
 <br>
-<a href="https://tianlanghacker.moe/blog/NAS/Migration-system-to-Hard-Disk" target="_blank">将OEC/OEC Turbo的系统迁移到外接硬盘里实现系统分区扩容</a>
+<a href="https://tianlanghacker.moe/blog/nas/migration-system-to-hard-disk" target="_blank">将OEC/OEC Turbo的系统迁移到外接硬盘里实现系统分区扩容</a>
 <br>
 本篇教程是教程如何刷机并且实现系统迁移到外接硬盘实现根目录扩容。
 
